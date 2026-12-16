@@ -1,0 +1,6 @@
+{
+  "name": "Stanza — Poetry Studio & Local Manuscript Editor",
+  "description": "Write poetry in a distraction-free studio with local .txt file storage, draft organization, dark theme, built-in spell checker, and phonetic rhyme finder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
